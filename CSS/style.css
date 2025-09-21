@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #fdf6e9;
+  width: 100%;
+  height: 100%;
+}
+
+header {
+}
+
+.img-cabecalho {
+  width: 100%;
+  height: 390px;
+  position: relative;
+}
+
+.container-img-logo {
+  position: absolute;
+  top: 10px;
+  left: 100px;
+}
+
+.img-logo {
+  width: 300px;
+  height: 305px;
+}
+
+.menu-navegacao {
+  list-style: none;
+  display: flex;
+  align-items: flex-end;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  top: 130px;
+  left: 35%;
+}
+
+.menu-navegacao li a {
+  color: #000000;
+  font-family: "montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 25px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.menu-navegacao a:hover {
+  color: #bf3316;
+}
+
+/* #home {
+  color: #bf3316;
+  text-decoration: underline;
+} */
+
+#cardapio {
+  font-size: 30px;
+  font-weight: 800;
+}
+
+main {
+  background-color: #09752e;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+footer {
+  width: 100%;
+  height: 400px;
+  background-color: #fcf0d9;
+}
+
+.rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.container-img-rodape {
+  flex: 1;
+}
+
+.img-rodape {
+  width: 340px;
+  height: 339px;
+  opacity: 0.3;
+}
+
+.container-endereco {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  flex: 2;
+}
+
+.endereco {
+  font-family: "montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+#icon-location {
+  width: 40px;
+  height: 40px;
+}
+
+.container-faleconosco {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.faleconosco {
+  font-family: "montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.instagram {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#icon-instagram {
+  width: 40px;
+  height: 40px;
+}
+
+.container-creditos {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.credito {
+  font-family: "montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+}

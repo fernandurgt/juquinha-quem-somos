@@ -1,0 +1,136 @@
+/* Estilos para o conteúdo principal da página "Quem Somos" */
+.main-quemsomos {
+    width: 85%; /* Define a largura principal do conteúdo */
+    margin: 60px auto; /* Centraliza o conteúdo e adiciona espaço no topo/baixo */
+    max-width: 1200px; /* Largura máxima para telas grandes */
+    font-family: Arial, sans-serif; /* Use a mesma fonte do seu site */
+    color: #333; /* Cor de texto padrão */
+}
+
+/* Seção da História */
+.historia-section {
+    display: flex;
+    align-items: center;
+    gap: 50px; /* Espaço entre a imagem e o texto */
+    margin-bottom: 80px; /* Espaço abaixo da seção da história */
+}
+
+.historia-imagem {
+    flex: 1; /* Ocupa metade do espaço */
+    min-width: 300px;
+}
+
+.historia-imagem img {
+    width: 100%;
+    border-radius: 10px; /* Bordas arredondadas para um visual suave */
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15); /* Sombra elegante */
+}
+
+.historia-texto {
+    flex: 1; /* Ocupa a outra metade */
+}
+
+.historia-texto h1 {
+    font-size: 2.8em;
+    color: #c02b2b; /* Um tom de vermelho, combine com sua logo */
+    margin-bottom: 10px;
+}
+
+.historia-texto h2 {
+    font-size: 1.5em;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 25px;
+    font-weight: normal;
+}
+
+.historia-texto p {
+    font-size: 1.1em;
+    line-height: 1.6; /* Espaçamento entre linhas para melhor leitura */
+}
+
+/* Seção de Valores */
+.valores-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f9f9f9; /* Fundo sutil para diferenciar a seção */
+    border-radius: 10px;
+}
+
+.valores-section h2 {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 50px;
+}
+
+.valores-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.valor-card {
+    flex: 1;
+    max-width: 300px;
+}
+
+.valor-icon {
+    width: 100px; /* Tamanho aumentado (era 70px) */
+    height: 100px; /* Altura correspondente para formar um círculo perfeito */
+    margin-bottom: 20px; /* Um pouco mais de espaço abaixo */
+    border-radius: 15%; /* Deixa a imagem perfeitamente redonda */
+    background-color: #fff; /* Fundo branco para destacar o ícone */
+    padding: 8px; /* Espaçamento interno para o ícone não tocar as bordas */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Sombra suave para dar profundidade */
+    object-fit: contain; /* Garante que sua imagem se ajuste bem dentro do círculo */
+}
+
+.valor-card h3 {
+    font-size: 1.4em;
+    color: #c02b2b;
+    margin-bottom: 15px;
+}
+
+.valor-card p {
+    font-size: 1em;
+    line-height: 1.5;
+}
+
+/* --- RESPONSIVIDADE --- */
+
+/* Para Tablets e telas menores */
+@media (max-width: 900px) {
+    .historia-section {
+        flex-direction: column; /* Coloca a imagem em cima do texto */
+    }
+
+    .historia-texto h1 { font-size: 2.4em; }
+    .historia-texto h2 { font-size: 1.3em; }
+}
+
+/* Para Celulares */
+@media (max-width: 600px) {
+    .main-quemsomos {
+        width: 95%;
+        margin: 30px auto;
+    }
+
+    .valores-container {
+        flex-direction: column; /* Empilha os cards de valores */
+        align-items: center;
+    }
+    
+    .valor-card {
+        margin-bottom: 30px;
+    }
+    .valores-container .valor-card:last-child {
+        margin-bottom: 0;
+    }
+}
+
+/* Estilo para o link ativo no menu de navegação */
+.menu-navegacao a.active {
+    color: #c02b2b; /* Cor de destaque */
+    font-weight: bold;
+    text-decoration: underline;
+}
